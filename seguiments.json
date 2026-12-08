@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "actualitzat": "2026-12-07T08:39:32+01:00",
+  "actualitzat": "2026-12-08T08:50:00+01:00",
   "seguiments": [
     {
       "slug": "aldarulls-placa-catalunya",
@@ -11,7 +11,7 @@
         "principal": "aldarulls-placa-catalunya-que-se-sap",
         "prefix": "Aldarulls a plaça Catalunya: actualització"
       },
-      "estat": "obert",
+      "estat": "tancat",
       "dies": [
         {
           "data": "2026-10-25",
