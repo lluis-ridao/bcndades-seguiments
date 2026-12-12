@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "actualitzat": "2026-12-11T08:38:53+01:00",
+  "actualitzat": "2026-12-12T08:45:00+01:00",
   "seguiments": [
     {
       "slug": "aldarulls-placa-catalunya",
@@ -4258,16 +4258,6 @@
       ]
     }
   ],
-  "calendari": [
-    {
-      "data": "2026-12-11",
-      "titol": "Vaga a les biblioteques públiques",
-      "text": "Vaga a tota la xarxa pública de biblioteques de Catalunya, convocada per Biblioteques en Lluita i la CGT. Reclamen més personal, millors condicions i una taula de negociació del sector.",
-      "font": {
-        "nom": "La Ciutat",
-        "url": "https://laciutat.cat/es/cataluna/bibliotecas-publicas-catalanas-convocan-nueva-huelga-11-diciembre-reclamar-mas-personal-recursos_906854_102.html"
-      }
-    }
-  ],
+  "calendari": [],
   "bulos": []
 }
